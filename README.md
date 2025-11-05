@@ -1,2 +1,2 @@
-# wk11
-SI 338 001 hw11
+# hw7-2022
+Starter Code for HW7 - JavaScript basics with Video
